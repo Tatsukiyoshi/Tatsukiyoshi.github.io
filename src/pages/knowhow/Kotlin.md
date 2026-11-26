@@ -15,17 +15,17 @@ nav: programming
 
   1. Windows 11
 
-      |Machine         |Env / FW                                           |Last Updated
-      |----------------|---------------------------------------------------|----------
-      |Windows Insider |[IntelliJ IDEA 2026.2.1](#intellij-idea)           |[2026/08/14](https://www.jetbrains.com/ja-jp/idea/)
-      |                |- Kotlin 2.4.10                                    |[2026/08/14](https://kotlinlang.org/docs/home.html)
-      |                |- Oracle JDK 25                                    |[2025/12/25](https://www.oracle.com/jp/java/technologies/downloads/)
-      |                |- PostgreSQL JDBC Driver 42.7.7                    |[2025/12/07](https://mvnrepository.com/artifact/org.postgresql/postgresql)
-      |                |[Android Studio Rabbit 3 Canary 2](#AndroidStudio) |[2026/11/03](https://developer.android.com/studio)
-      |                |- Kotlin 2.4.21                                    |[2026/11/03](https://kotlinlang.org/docs/home.html)
-      |                |- Android SDK Platform 37.0.1                      |2026/08/13
-      |                |- Android SDK Command-line Tools 23.0              |2026/08/19
-      |                |- Android Emulator v.37.3.6                        |2026/11/03
+      |Machine         |Env / FW                                             |Last Updated
+      |----------------|-----------------------------------------------------|----------
+      |Windows Insider |[IntelliJ IDEA 2026.2.1](#intellij-idea)             |[2026/08/14](https://www.jetbrains.com/ja-jp/idea/)
+      |                |- Kotlin 2.4.10                                      |[2026/08/14](https://kotlinlang.org/docs/home.html)
+      |                |- Oracle JDK 25                                      |[2025/12/25](https://www.oracle.com/jp/java/technologies/downloads/)
+      |                |- PostgreSQL JDBC Driver 42.7.7                      |[2025/12/07](https://mvnrepository.com/artifact/org.postgresql/postgresql)
+      |                |[Android Studio Stingray 1 Canary 3](#AndroidStudio) |[2026/11/26](https://developer.android.com/studio)
+      |                |- Kotlin 2.4.21                                      |[2026/11/03](https://kotlinlang.org/docs/home.html)
+      |                |- Android SDK Platform 37.0.3                        |2026/11/26
+      |                |- Android SDK Command-line Tools 23.0                |2026/08/19
+      |                |- Android Emulator v.37.4.2                          |2026/11/26
 
   1. macOS Sequoia 15.6.1
 
@@ -206,17 +206,17 @@ nav: programming
 
 ### Android / Android Studio <a id="AndroidStudio"></a>
   - Windows
-    - Android Studio Rabbit 3 | 2026.2.3 Canary 2
+    - Android Studio Stingray 1 | 2026.3.1 Canary 3
       ```
-      Build #AI-262.10968.63.2623.16736312, built on October 27, 2026
-      Runtime version: 25.0.4+-16680714-b508.27 amd64
+      Build #AI-263.7307.200.2631.17021371, built on November 24, 2026
+      Runtime version: 25.0.4.1+-16960414-b635.79 amd64
       VM: OpenJDK 64-Bit Server VM by JetBrains s.r.o.
       Toolkit: sun.awt.windows.WToolkit
       Windows 11.0
       Exception reporter ID: 231124159ef5845-c0a6-48bf-9751-9a420bd718e3
       StudioFlags with current overrides:
         LazyStudioFlagSettings(StudioFlagSettings(data.size=0)):
-        PropertyOverrides(cache.size=490):
+        PropertyOverrides(cache.size=471):
           flags.configuration.level=PREVIEW
         MendelOverrides(MendelFlagsProvider count=1):
         ServerFlagOverrides(No server flags are enabled.):
@@ -229,15 +229,15 @@ nav: programming
       Cores: 8
       Registry:
         ide.experimental.ui=true
-        gradle.phased.sync.bridge.disabled=true
         gradle.phased.sync.enabled=true
         com.android.studio.ml.activeModel=com.android.studio.ml.AidaModel
+        gradle.phased.sync.bridge.disabled=true
       Non-Bundled Plugins:
-        Dart (510.0.0)
-        io.flutter (97.0.0)
-        com.redhat.devtools.lsp4ij (0.21.0)
-        PerforceDirectPlugin (262.8665.176)
-        Subversion (262.10968.211)
+        Dart (511.0.0)
+        io.flutter (98.0.0)
+        com.redhat.devtools.lsp4ij (0.30.1)
+        PerforceDirectPlugin (263.7307.101)
+        Subversion (263.7307.354)
       ```
   - macOS
     - Android Studio Narwhal 3 Feature Drop | 2025.1.3
@@ -323,6 +323,11 @@ nav: programming
       - レイアウトが崩れる事象
         - [Behavior changes: Apps targeting Android 15 or higher](https://developer.android.com/about/versions/15/behavior-changes-15) を参照のうえ、見直す
   - 対応履歴
+    - Stingray
+      - 2026.3.1
+        - Canary 3
+          - Android Gradle Plugin 9.5.0 -> 9.5.3
+          - Android Emulator 37.4.2
     - Rabbit
       - 2026.2.3
         - Canary 2
