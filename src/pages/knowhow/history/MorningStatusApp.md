@@ -4,6 +4,14 @@ title: History of Morning Status App
 nav: programming
 ---
 
+- Vitest 5.1.2
+- PandaCSS 2.6.0
+  - ESLintで検出できるように構成
+- Playwright 1.64.1にアップデート
+  - Instagram収集時のUbuntuが26.04.1になったため、それまでの1.59.0がサポート外に！
+- PandaaCSS 2.3.0で配色トークン活用推進
+  ![トップページ](/images/MorningStatusApp/20261103_MorningStatusApp.png)
+  ![メンバー一覧](/images/MorningStatusApp/20261103_MemberList.png)
 - トップページに当日のイベントが表示できるようにした
   ![今日の予定](/images/MorningStatusApp/20261010_Heartful11Live.png)
 - 秋ツアー開始時にファイナル公演が告知された

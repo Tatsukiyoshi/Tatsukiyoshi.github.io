@@ -117,6 +117,9 @@ nav: programming
     |                |- Recharts 3.8.1      |[2026/04/25](https://recharts.github.io/)
     |                |- React Flow 12.11.1  |[2026/06/27](https://reactflow.dev/)
     |                |- Playwright 1.64.1   |[2026/11/08](https://Playwright.dev/)
+    |                |- Vitest 5.1.2        |[2026/11/29](https://vitest.dev/)
+    |                |  - @testing-library/ |[2026/11/29](https://github.com/testing-library/jest-dom)
+    |                |    jsdom 8.0.0       |
     |                |- Electrobun 2.0.2    |[2026/10/01](https://github.com/blackboardsh/electrobun)
 
   - コンテンツ取得
@@ -135,15 +138,7 @@ nav: programming
     - [コーヒーカップ](https://icons8.com/icon/115642/cafe)アイコン by [Icons8](https://icons8.com)
 
   - [履歴](./history/MorningStatusApp)
-    - PandaCSS 2.6.0
-      - ESLintで検出できるように構成
-    - Playwright 1.64.1にアップデート
-      - Instagram収集時のUbuntuが26.04.1になったため、それまでの1.59.0がサポート外に！
-    - PandaaCSS 2.3.0で配色トークン活用推進
-      ![トップページ](/images/MorningStatusApp/20261103_MorningStatusApp.png)
-      ![メンバー一覧](/images/MorningStatusApp/20261103_MemberList.png)
-    - トップページに当日のイベントが表示できるようにした
-      ![今日の予定](/images/MorningStatusApp/20261010_Heartful11Live.png)
+    - Vitest 5.1.2
 
 ##  ノウハウ
 ### TypeScript
