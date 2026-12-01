@@ -5,6 +5,11 @@ nav: main
 ---
 
 - Update History
+  - [Golden Gate 27.2.1](https://www.apple.com/jp/os/macos/)
+    <span style="color: red;">*<<2026/11/23 updated from Tahoe 27.2>>*</span>
+    - アップデート
+      ![Update](/images/macOS/20261123_macOS_Golden_Gate27.2.1Update.png)
+      ![Updated](/images/macOS/20261123_macOS_Golden_Gate27.2.1.png)
   - [Golden Gate 27.2](https://www.apple.com/jp/os/macos/)
     <span style="color: red;">*<<2026/10/28 updated from Tahoe 27.0.1>>*</span>
     - アップデート

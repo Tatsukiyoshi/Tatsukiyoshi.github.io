@@ -39,10 +39,12 @@ OS                                 |Hardware            |Language
 
 ##  [Windows Insider](https://blogs.windows.com/windows-insider/)<a id="WindowsInsider"></a> ([履歴](./history/Windows))
   - Windows 11 Insider Experimental (Future Platforms) Preview Build (Build 29xxx)
-    - [Build 29708.1003](https://blogs.windows.com/windows-insider/2026/11/13/announcing-new-builds-for-13-november-2026/) <span style="color: red;">*<<2026/11/14 updated from Build 29704.1010 >>*</span>
-      ![Windows Update](/images/Windows/20261114_WindowsUpdated.png)
+    - [Build 29712.1013](https://blogs.windows.com/windows-insider/2026/11/20/announcing-new-builds-for-20-november-2026/) <span style="color: red;">*<<2026/11/21 updated from Build 29708.1003 >>*</span>
+      ![Windows Update](/images/Windows/20261121_WindowsUpdate_ExperimentalFuture.png)
+      - ライセンス条項のレビュー
+        ![LicenseTerm](/images/Windows/20261121_WindowsLicenseTermReview.png)
       - ウォーターマーク（右下のバージョン情報）
-        ![Version Information](/images/Windows/20261114_Windows11_Build29708.png)
+        ![Version Information](/images/Windows/20261121_Windows11_Build29712.png)
   - [Canary Channel](https://aka.ms/CanaryLatest)
   - [Dev Channelへの変更](https://mitomoha.hatenablog.com/entry/2023/08/11/010623)
 
@@ -145,12 +147,11 @@ OS                                 |Hardware            |Language
       - [【WSL2】Ubuntu 20.04.4 LTS を 22.04 LTS へアップグレードした](https://zenn.dev/ryuu/articles/upgrade-ubuntu2204-wsl)
 
 ##  [macOS](https://www.apple.com/jp/macos/)<a id="mac"></a> ([履歴](./history/macOS))
-  - [Golden Gate 27.2](https://www.apple.com/jp/os/macos/)
-    <span style="color: red;">*<<2026/10/28 updated from Tahoe 27.0.1>>*</span>
+  - [Golden Gate 27.2.1](https://www.apple.com/jp/os/macos/)
+    <span style="color: red;">*<<2026/11/23 updated from Tahoe 27.2>>*</span>
     - アップデート
-      ![Update](/images/macOS/20261028_macOS_Golden_Gate27.2Upgrade.png)
-    - バージョン情報
-      ![Golden Gate 27.2](/images/macOS/20261028_macOS_Golden_Gate27.2.png)
+      ![Update](/images/macOS/20261123_macOS_Golden_Gate27.2.1Update.png)
+      ![Updated](/images/macOS/20261123_macOS_Golden_Gate27.2.1.png)
   - ノウハウ
     - [開発ツール](/knowhow/Tools#macos)
 
