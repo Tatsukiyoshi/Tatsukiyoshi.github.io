@@ -3,6 +3,8 @@ layout: ../../layouts/DigestLayout.astro
 title: ダイジェスト
 ---
 - 2026年
+  - 12月
+    - [上期（2026/11/30～2026/11/30）](/digest/2026/December/1stH)
   - 11月
     - [下期（2026/11/15～2026/11/30）](/digest/2026/November/2ndH)
     - [上期（2026/11/1～2026/11/15）](/digest/2026/November/1stH)
