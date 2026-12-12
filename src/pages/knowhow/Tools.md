@@ -11,7 +11,7 @@ OS/言語を問わず利用するツールの情報
 
 ##  共通 <a id="Common"></a>
 ### エディタ
-- [Visual Studio Code 1.149.0](https://code.visualstudio.com/) <span style="color: red;">*<<2026/12/05 updated from 1.148.0>>*</span>
+- [Visual Studio Code 1.150.0](https://code.visualstudio.com/) <span style="color: red;">*<<2026/12/12 updated from 1.149.0>>*</span>
   ```
   Atomをベースに開発された業界標準エディタ（Electonで実装）
   ```

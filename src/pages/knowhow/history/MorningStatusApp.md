@@ -4,6 +4,8 @@ title: History of Morning Status App
 nav: programming
 ---
 
+- アンジュルム新メンバー追加
+  ![Angerme](/images/MorningStatusApp/20261210_MorningStatusApp.png)
 - Vitest 5.1.2
 - PandaCSS 2.6.0
   - ESLintで検出できるように構成

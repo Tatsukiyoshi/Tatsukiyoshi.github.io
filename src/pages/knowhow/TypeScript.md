@@ -139,6 +139,8 @@ nav: programming
     - [コーヒーカップ](https://icons8.com/icon/115642/cafe)アイコン by [Icons8](https://icons8.com)
 
   - [履歴](./history/MorningStatusApp)
+    - アンジュルム新メンバー追加
+      ![Angerme](/images/MorningStatusApp/20261210_MorningStatusApp.png)
     - Vitest 5.1.2
 
 ##  ノウハウ
