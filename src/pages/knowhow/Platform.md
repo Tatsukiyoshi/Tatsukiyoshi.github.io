@@ -39,10 +39,10 @@ OS                                 |Hardware            |Language
 
 ##  [Windows Insider](https://blogs.windows.com/windows-insider/)<a id="WindowsInsider"></a> ([履歴](./history/Windows))
   - Windows 11 Insider Experimental (Future Platforms) Preview Build (Build 29xxx)
-    - [Build 29716.1013](https://blogs.windows.com/windows-insider/2026/12/04/announcing-new-builds-for-4-december-2026/) <span style="color: red;">*<<2026/12/05 updated from Build 29712.1013 >>*</span>
-      ![Windows Update](/images/Windows/20261205_WindowsUpdate_ExperimentalFuture.png)
+    - [Build 29728.1002](https://blogs.windows.com/windows-insider/2026/12/14/announcing-new-builds-for-11-december-2026/) <span style="color: red;">*<<2026/12/15 updated from Build 29716.1013 >>*</span>
+      ![Windows Update](/images/Windows/20261215_WindowsUpdate_ExperimentalFuture.png)
       - ウォーターマーク（右下のバージョン情報）
-        ![Version Information](/images/Windows/20261205_Windows11_Build29716.png)
+        ![Version Information](/images/Windows/20261215_Windows11_Build29728.png)
   - [Canary Channel](https://aka.ms/CanaryLatest)
   - [Dev Channelへの変更](https://mitomoha.hatenablog.com/entry/2023/08/11/010623)
 
