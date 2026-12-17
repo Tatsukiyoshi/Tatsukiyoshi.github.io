@@ -120,6 +120,7 @@ nav: programming
     |                |- Vitest 5.1.2        |[2026/11/29](https://vitest.dev/)
     |                |  - @testing-library/ |[2026/11/29](https://github.com/testing-library/jest-dom)
     |                |    jsdom 8.0.0       |
+    |                |- Prettier 3.10.2     |[2026/12/09](https://prettier.io/)
     |                |- Electrobun 2.0.2    |[2026/10/01](https://github.com/blackboardsh/electrobun)
 
   - コンテンツ取得
@@ -138,6 +139,8 @@ nav: programming
     - [コーヒーカップ](https://icons8.com/icon/115642/cafe)アイコン by [Icons8](https://icons8.com)
 
   - [履歴](./history/MorningStatusApp)
+    - アンジュルム新メンバー追加
+      ![Angerme](/images/MorningStatusApp/20261210_MorningStatusApp.png)
     - Vitest 5.1.2
 
 ##  ノウハウ
