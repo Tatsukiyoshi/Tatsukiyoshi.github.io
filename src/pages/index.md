@@ -7,7 +7,7 @@ title: リスキリング トップページ
 ```
 隔週日曜日に更新（2025年11月より）
 ```
-[最新ダイジェスト（2026/11/30～2026/12/15）](/digest/2026/December/1stH) / [一覧](/digest/list)
+[最新ダイジェスト（2026/12/16～2026/12/19）](/digest/2026/December/2ndH) / [一覧](/digest/list)
 
 ##  環境 <a id="Environment"></a>
 ```
@@ -27,7 +27,7 @@ Tools               |Win|mac|Chr|Updated   |Detail
 --------------------|---|---|---|----------|--------
 Git                 | * | * | * |2026/02/26|[2.53.0](https://git-scm.com/download)
 Visual Studio Code  | * | * | * |2026/12/15|[1.151.0](https://code.visualstudio.com/)
-Zed                 | * | * | - |2026/12/03|[1.31.0](https://zed.dev)
+Zed                 | * | * | - |2026/12/18|[1.33.0](https://zed.dev)
 Delta               | * | * |   |2026/10/22|[0.21.0](https://delta.dev/)
 Claude Code         | * | * | - |2026/10/11|[2.1.296](https://github.com/anthropics/claude-code)
 Codex               | - | * |   |2026/06/24|[26.616.81150](https://openai.com/ja-JP/codex/)
