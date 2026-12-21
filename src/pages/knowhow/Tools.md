@@ -289,9 +289,9 @@ OS/言語を問わず利用するツールの情報
 
 ##  macOS <a id="macOS"></a>
 - Xcode
-  - [Xcode 27.0 Beta 2](https://developer.apple.com/jp/xcode/) <span style="color: red;">*<<2026/06/26 Updated from 26.4>>*</span>
-  - Device Hubに刷新
-    ![Device Hub](/images/macOS/20260627_Device_Hub_XCode27.0Beta2.png)
+  - [Xcode 27.3](https://developer.apple.com/jp/xcode/) <span style="color: red;">*<<2026/12/21 Updated from 27.0 Beta 2>>*</span>
+    - iPhone Duo
+      ![On iOS 27.3](/images/rust/20261221_Tauri2.13.1_iPhoneDuo_iOS27.3.png)
   - iOS Simulatorの更新
     - 追加した直後は検証される
       ![Runtime検証](/images/iOS/20260316_iPhone17_Pro_iOS26.3.1_Init.png)
@@ -301,6 +301,9 @@ OS/言語を問わず利用するツールの情報
       ![Components Update](/images/macOS/20250301_XCode_Components_Update.png)
       ![Components Updating](/images/macOS/20250301_XCode_Components_Updating.png)
   - 履歴
+    - [Xcode 27.0 Beta 2](https://developer.apple.com/jp/xcode/) <span style="color: red;">*<<2026/06/26 Updated from 26.4>>*</span>
+      - Device Hubに刷新
+        ![Device Hub](/images/macOS/20260627_Device_Hub_XCode27.0Beta2.png)
     - [Xcode 26.4](https://developer.apple.com/jp/xcode/) <span style="color: red;">*<<2026/03/28 Updated from 26.3>>*</span>
     - [Xcode 26.3](https://developer.apple.com/jp/xcode/) <span style="color: red;">*<<2026/02/28 Updated from 26.2>>*</span>
     - [Xcode 26.2](https://developer.apple.com/jp/xcode/) <span style="color: red;">*<<2025/12/17 Updated from 26.2 Beta>>*</span>

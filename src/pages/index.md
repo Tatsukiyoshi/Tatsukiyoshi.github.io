@@ -37,7 +37,7 @@ PowerShell          | * |   |   |2026/10/16|[7.6.7](https://github.com/PowerShel
 GitHub Desktop      | * |   |   |2025/06/18|[3.5.0](https://desktop.github.com/release-notes/)
 Claude Desktop      | * |   |   |2026/01/30|[1.1.1520](https://claude.com/)
 mise                | * |   |   |2026/01/24|[2026.1.6](https://mise.jdx.dev/)
-Xcode               |   | * |   |2026/06/26|[27.0 Beta 2](https://developer.apple.com/jp/xcode/)
+Xcode               |   | * |   |2026/12/21|[27.3](https://developer.apple.com/jp/xcode/)
 CocoaPods           |   | * |   |2026/12/15|[1.17.0_1](https://github.com/CocoaPods/CocoaPods)
 GIMP                |   | * |   |2025/03/18|[3.0](https://www.gimp.org/)
 
@@ -51,7 +51,7 @@ GIMP                |   | * |   |2025/03/18|[3.0](https://www.gimp.org/)
 Language                         |Updated   |Detail
 ---------------------------------|----------|--------
 [.NET](/knowhow/NET)             |2026/10/30|Update: Visual Studio Community 2026 18.11.3
-[Rust](/knowhow/Rust)            |2026/05/01|Update: Rust 1.95.0 / Tauri 2.11.0
+[Rust](/knowhow/Rust)            |2026/12/21|Update: Rust 1.100.1 / Tauri 2.13.1 / XCode 27.3
 [Kotlin](/knowhow/Kotlin)        |2026/11/26|Update: Android Studio Stingray 1 Canary 3
 [Flutter](/knowhow/Flutter)      |2026/06/27|Update: Flutter 3.44.4@macOS
 [TypeScript](/knowhow/TypeScript)|2026/12/09|Install: Prettier 3.10.2

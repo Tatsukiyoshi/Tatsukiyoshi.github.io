@@ -61,12 +61,12 @@ nav: programming
 
       |Machine    |Env / FW             |Last Updated
       |-----------|---------------------|----------
-      |macOS      |Rust 1.95.0          |2026/05/01
+      |macOS      |Rust 1.100.1         |2026/12/21
       |           |Node 22.6.0          |2024/08/17
-      |           |Tauri 2.11.0         |2026/05/01
-      |           |- React 19.2.5       |2026/05/01
-      |           |- Bun 1.3.13         |2026/05/01
-      |           |- Vite 8.0.10        |2026/05/01
+      |           |Tauri 2.13.1         |2026/12/21
+      |           |- React 19.3.1       |2026/12/21
+      |           |- Bun 1.4.3          |2026/12/21
+      |           |- Vite 8.4.5         |2026/12/21
 
 ##  ノウハウ
 ### Rust
@@ -395,6 +395,9 @@ nav: programming
   - [Build smaller, faster, and more secure desktop applications with a web frontend](https://tauri.studio/) ([履歴](./history/Tauri))
   - Document
     - [SplashScreen](#Splashscreen)
+  - V2.13.1
+    - iOS 27.3 / iPhone Duo
+      ![On iOS 27.3](/images/rust/20261221_Tauri2.13.1_iPhoneDuo_iOS27.3.png)
   - V2.11.0
     - Windows on Rust 1.95.0 + Svelte 5.55.5
       ![On Windows](/images/rust/20260501_Tauri2.11.0_Windows.png)
