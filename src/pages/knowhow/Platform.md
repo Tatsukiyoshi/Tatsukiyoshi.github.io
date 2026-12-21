@@ -145,11 +145,12 @@ OS                                 |Hardware            |Language
       - [【WSL2】Ubuntu 20.04.4 LTS を 22.04 LTS へアップグレードした](https://zenn.dev/ryuu/articles/upgrade-ubuntu2204-wsl)
 
 ##  [macOS](https://www.apple.com/jp/macos/)<a id="mac"></a> ([履歴](./history/macOS))
-  - [Golden Gate 27.2.1](https://www.apple.com/jp/os/macos/)
-    <span style="color: red;">*<<2026/11/23 updated from Tahoe 27.2>>*</span>
+  - [Golden Gate 27.3](https://www.apple.com/jp/os/macos/)
+    <span style="color: red;">*<<2026/12/21 updated from Golden Gate 27.2.1>>*</span>
     - アップデート
-      ![Update](/images/macOS/20261123_macOS_Golden_Gate27.2.1Update.png)
-      ![Updated](/images/macOS/20261123_macOS_Golden_Gate27.2.1.png)
+      ![Update](/images/macOS/20261221_macOS_Golden_Gate27.3Update.png)
+      ![Updated](/images/macOS/20261221_macOS_Golden_Gate27.3Updated.png)
+      ![Version](/images/macOS/20261221_macOS_Golden_Gate27.3.png)
   - ノウハウ
     - [開発ツール](/knowhow/Tools#macos)
 

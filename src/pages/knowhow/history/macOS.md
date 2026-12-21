@@ -5,19 +5,25 @@ nav: main
 ---
 
 - Update History
+  - [Golden Gate 27.3](https://www.apple.com/jp/os/macos/)
+    <span style="color: red;">*<<2026/12/21 updated from Golden Gate 27.2.1>>*</span>
+    - アップデート
+      ![Update](/images/macOS/20261221_macOS_Golden_Gate27.3Update.png)
+      ![Updated](/images/macOS/20261221_macOS_Golden_Gate27.3Updated.png)
+      ![Version](/images/macOS/20261221_macOS_Golden_Gate27.3.png)
   - [Golden Gate 27.2.1](https://www.apple.com/jp/os/macos/)
-    <span style="color: red;">*<<2026/11/23 updated from Tahoe 27.2>>*</span>
+    <span style="color: red;">*<<2026/11/23 updated from Golden Gate 27.2>>*</span>
     - アップデート
       ![Update](/images/macOS/20261123_macOS_Golden_Gate27.2.1Update.png)
       ![Updated](/images/macOS/20261123_macOS_Golden_Gate27.2.1.png)
   - [Golden Gate 27.2](https://www.apple.com/jp/os/macos/)
-    <span style="color: red;">*<<2026/10/28 updated from Tahoe 27.0.1>>*</span>
+    <span style="color: red;">*<<2026/10/28 updated from Golden Gate 27.0.1>>*</span>
     - アップデート
       ![Update](/images/macOS/20261028_macOS_Golden_Gate27.2Upgrade.png)
     - バージョン情報
       ![Golden Gate 27.2](/images/macOS/20261028_macOS_Golden_Gate27.2.png)
   - [Golden Gate 27.0.1](https://www.apple.com/jp/os/macos/)
-    <span style="color: red;">*<<2026/09/29 updated from Tahoe 27.0>>*</span>
+    <span style="color: red;">*<<2026/09/29 updated from Golden Gate 27.0>>*</span>
     - バージョン情報
       ![Golden Gate 27.0.1](/images/macOS/20260929_macOS_Golden_Gate27.0.1.png)
   - [Golden Gate 27.0](https://www.apple.com/jp/os/macos/)
