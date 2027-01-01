@@ -11,7 +11,7 @@ OS/言語を問わず利用するツールの情報
 
 ##  共通 <a id="Common"></a>
 ### エディタ
-- [Visual Studio Code 1.151.0](https://code.visualstudio.com/) <span style="color: red;">*<<2026/12/15 updated from 1.150.0>>*</span>
+- [Visual Studio Code 1.151.1](https://code.visualstudio.com/) <span style="color: red;">*<<2026/12/21 updated from 1.151.0>>*</span>
   ```
   Atomをベースに開発された業界標準エディタ（Electonで実装）
   ```
@@ -32,11 +32,11 @@ OS/言語を問わず利用するツールの情報
   Atom開発者によるエディタ（Rustで実装）
   ```
   - Windows
-    - [Zed 1.31.0](https://zed.dev/windows) <span style="color: red;">*<<2026/12/03 updated from 1.30.2>>*</span>
+    - [Zed 1.33.0](https://zed.dev/windows) <span style="color: red;">*<<2026/12/18 updated from 1.31.0>>*</span>
       ![Claude Tasks](/images/ClaudeCode/20260711_Claude_Task_on_Zed.png)
       ![On boarding](/images/Zed/20251018_Zed_On_boarding.png)
   - macOS
-    - [Zed 1.31.0](https://zed.dev) <span style="color: red;">*<<2026/12/05 updated from 1.29.3>>*</span>
+    - [Zed 1.33.0](https://zed.dev) <span style="color: red;">*<<2026/12/21 updated from 1.31.0>>*</span>
   - 解消されたバグ
     - Claude Agentが提示するAskUserQuestionダイアログで、SubmitするとAgent Panelが閉じてしまう
       - 直近の1.17.2で解消された模様
@@ -289,9 +289,9 @@ OS/言語を問わず利用するツールの情報
 
 ##  macOS <a id="macOS"></a>
 - Xcode
-  - [Xcode 27.0 Beta 2](https://developer.apple.com/jp/xcode/) <span style="color: red;">*<<2026/06/26 Updated from 26.4>>*</span>
-  - Device Hubに刷新
-    ![Device Hub](/images/macOS/20260627_Device_Hub_XCode27.0Beta2.png)
+  - [Xcode 27.3](https://developer.apple.com/jp/xcode/) <span style="color: red;">*<<2026/12/21 Updated from 27.0 Beta 2>>*</span>
+    - iPhone Duo
+      ![On iOS 27.3](/images/rust/20261221_Tauri2.13.1_iPhoneDuo_iOS27.3.png)
   - iOS Simulatorの更新
     - 追加した直後は検証される
       ![Runtime検証](/images/iOS/20260316_iPhone17_Pro_iOS26.3.1_Init.png)
@@ -301,6 +301,9 @@ OS/言語を問わず利用するツールの情報
       ![Components Update](/images/macOS/20250301_XCode_Components_Update.png)
       ![Components Updating](/images/macOS/20250301_XCode_Components_Updating.png)
   - 履歴
+    - [Xcode 27.0 Beta 2](https://developer.apple.com/jp/xcode/) <span style="color: red;">*<<2026/06/26 Updated from 26.4>>*</span>
+      - Device Hubに刷新
+        ![Device Hub](/images/macOS/20260627_Device_Hub_XCode27.0Beta2.png)
     - [Xcode 26.4](https://developer.apple.com/jp/xcode/) <span style="color: red;">*<<2026/03/28 Updated from 26.3>>*</span>
     - [Xcode 26.3](https://developer.apple.com/jp/xcode/) <span style="color: red;">*<<2026/02/28 Updated from 26.2>>*</span>
     - [Xcode 26.2](https://developer.apple.com/jp/xcode/) <span style="color: red;">*<<2025/12/17 Updated from 26.2 Beta>>*</span>
@@ -312,7 +315,7 @@ OS/言語を問わず利用するツールの情報
     - [Xcode 16.4](https://developer.apple.com/jp/xcode/) <span style="color: red;">*<<2025/05/31 Updated from 16.3>>*</span>
       ![iOS 18.5 Simulator](/images/macOS/20250531_Download_iOS18.5_Simulator.png)
 - Homebrew 5.0.5 <span style="color: red;">*<<2025/12/09 Updated>>*</span>
-- [CocoaPods 1.16.2_2](https://github.com/CocoaPods/CocoaPods) <span style="color: red;">*<<2026/02/01 Updated from 1.16.2_1>>*</span>
+- [CocoaPods 1.17.0_1](https://github.com/CocoaPods/CocoaPods) <span style="color: red;">*<<2026/12/21 Updated from 1.16.2_2>>*</span>
   - Homebrew / CocoaPodsのインストール
     ```
     /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"

@@ -5,6 +5,9 @@ nav: programming
 ---
 
 ##  Tauri
+  - V2.13.1
+    - iOS 27.3 / iPhone Duo
+      ![On iOS 27.3](/images/rust/20261221_Tauri2.13.1_iPhoneDuo_iOS27.3.png)
   - V2.11.0
     - Windows on Rust 1.95.0 + Svelte 5.55.5
       ![On Windows](/images/rust/20260501_Tauri2.11.0_Windows.png)

@@ -7,7 +7,9 @@ title: リスキリング トップページ
 ```
 隔週日曜日に更新（2025年11月より）
 ```
-[最新ダイジェスト（2026/11/30～2026/12/15）](/digest/2026/December/1stH) / [一覧](/digest/list)
+[最新ダイジェスト（2026/12/16～2026/12/31）](/digest/2026/December/2ndH) / [一覧](/digest/list)
+
+年間まとめ: [2026年](/digest/2026/annual)
 
 ##  環境 <a id="Environment"></a>
 ```
@@ -19,15 +21,15 @@ Platform                    |Updated   |Detail
 ----------------------------|----------|--------
 Windows Insider             |2026/12/15|[Build 29728.1002](https://blogs.windows.com/windows-insider/)
 Windows                     |2026/10/14|[26H2(26300.9711)](https://www.microsoft.com/ja-jp/windows/?r=1)
-macOS                       |2026/11/23|[Golden Gate 27.2.1](https://www.apple.com/jp/os/macos/)
+macOS                       |2026/12/31|[Golden Gate 27.3.1](https://www.apple.com/jp/os/macos/)
 ChromeOS Flex               |2026/08/16|[151.0.7922.141](https://chromereleases.googleblog.com/search/label/ChromeOS%20Flex)
 Ubuntu Desktop              |2026/10/19|[26.10](https://jp.ubuntu.com/download)
 
 Tools               |Win|mac|Chr|Updated   |Detail
 --------------------|---|---|---|----------|--------
 Git                 | * | * | * |2026/02/26|[2.53.0](https://git-scm.com/download)
-Visual Studio Code  | * | * | * |2026/12/15|[1.151.0](https://code.visualstudio.com/)
-Zed                 | * | * | - |2026/12/03|[1.31.0](https://zed.dev)
+Visual Studio Code  | * | * | * |2026/12/21|[1.151.1](https://code.visualstudio.com/)
+Zed                 | * | * | - |2026/12/18|[1.33.0](https://zed.dev)
 Delta               | * | * |   |2026/10/22|[0.21.0](https://delta.dev/)
 Claude Code         | * | * | - |2026/10/11|[2.1.296](https://github.com/anthropics/claude-code)
 Codex               | - | * |   |2026/06/24|[26.616.81150](https://openai.com/ja-JP/codex/)
@@ -37,8 +39,8 @@ PowerShell          | * |   |   |2026/10/16|[7.6.7](https://github.com/PowerShel
 GitHub Desktop      | * |   |   |2025/06/18|[3.5.0](https://desktop.github.com/release-notes/)
 Claude Desktop      | * |   |   |2026/01/30|[1.1.1520](https://claude.com/)
 mise                | * |   |   |2026/01/24|[2026.1.6](https://mise.jdx.dev/)
-Xcode               |   | * |   |2026/06/26|[27.0 Beta 2](https://developer.apple.com/jp/xcode/)
-CocoaPods           |   | * |   |2026/02/01|[1.16.2_2](https://github.com/CocoaPods/CocoaPods)
+Xcode               |   | * |   |2026/12/21|[27.3](https://developer.apple.com/jp/xcode/)
+CocoaPods           |   | * |   |2026/12/15|[1.17.0_1](https://github.com/CocoaPods/CocoaPods)
 GIMP                |   | * |   |2025/03/18|[3.0](https://www.gimp.org/)
 
 ## プログラミング言語 <a id="ProgrammingLanguage"></a>
@@ -51,7 +53,7 @@ GIMP                |   | * |   |2025/03/18|[3.0](https://www.gimp.org/)
 Language                         |Updated   |Detail
 ---------------------------------|----------|--------
 [.NET](/knowhow/NET)             |2026/10/30|Update: Visual Studio Community 2026 18.11.3
-[Rust](/knowhow/Rust)            |2026/05/01|Update: Rust 1.95.0 / Tauri 2.11.0
+[Rust](/knowhow/Rust)            |2026/12/21|Update: Rust 1.100.1 / Tauri 2.13.1 / XCode 27.3
 [Kotlin](/knowhow/Kotlin)        |2026/11/26|Update: Android Studio Stingray 1 Canary 3
 [Flutter](/knowhow/Flutter)      |2026/06/27|Update: Flutter 3.44.4@macOS
 [TypeScript](/knowhow/TypeScript)|2026/12/09|Install: Prettier 3.10.2

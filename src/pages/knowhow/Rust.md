@@ -61,12 +61,12 @@ nav: programming
 
       |Machine    |Env / FW             |Last Updated
       |-----------|---------------------|----------
-      |macOS      |Rust 1.95.0          |2026/05/01
+      |macOS      |Rust 1.100.1         |2026/12/21
       |           |Node 22.6.0          |2024/08/17
-      |           |Tauri 2.11.0         |2026/05/01
-      |           |- React 19.2.5       |2026/05/01
-      |           |- Bun 1.3.13         |2026/05/01
-      |           |- Vite 8.0.10        |2026/05/01
+      |           |Tauri 2.13.1         |2026/12/21
+      |           |- React 19.3.1       |2026/12/21
+      |           |- Bun 1.4.3          |2026/12/21
+      |           |- Vite 8.4.5         |2026/12/21
 
 ##  ノウハウ
 ### Rust
@@ -395,6 +395,9 @@ nav: programming
   - [Build smaller, faster, and more secure desktop applications with a web frontend](https://tauri.studio/) ([履歴](./history/Tauri))
   - Document
     - [SplashScreen](#Splashscreen)
+  - V2.13.1
+    - iOS 27.3 / iPhone Duo
+      ![On iOS 27.3](/images/rust/20261221_Tauri2.13.1_iPhoneDuo_iOS27.3.png)
   - V2.11.0
     - Windows on Rust 1.95.0 + Svelte 5.55.5
       ![On Windows](/images/rust/20260501_Tauri2.11.0_Windows.png)
@@ -471,6 +474,158 @@ nav: programming
       ```
       Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
       ```
+  - 初期化(iOS)
+    ```
+    bun run tauri ios init
+    ```
+    <details>
+    <summary>
+    初期化ログ(2026/12/21)
+    </summary>
+
+    ```sh
+    bun run tauri ios init
+    $ tauri ios init
+    /opt/homebrew/bin/xcodegen
+    /opt/homebrew/bin/idevicesyslog
+    /opt/homebrew/bin/pod
+    Outdated dependencies:
+      - `cocoapods` is at 1.16.2_2; latest version is 1.17.0_1
+      - `libimobiledevice` is at 1.4.0; latest version is 1.4.0_3
+      - `xcodegen` is at 2.45.4; latest version is 2.49.1
+    Would you like these outdated dependencies to be updated for you? [Y/n]: Y
+    /opt/homebrew/Cellar/cocoapods/1.16.2_2/bin/pod
+    /opt/homebrew/Cellar/cocoapods/1.16.2_2/bin/xcodeproj
+    /opt/homebrew/Cellar/cocoapods/1.16.2_2/libexec/bin/ (5 files)
+    /opt/homebrew/Cellar/cocoapods/1.16.2_2/libexec/cache/ (34 files)
+    /opt/homebrew/Cellar/cocoapods/1.16.2_2/libexec/doc/ (11490 files)
+    /opt/homebrew/Cellar/cocoapods/1.16.2_2/libexec/extensions/ (4 files)
+    /opt/homebrew/Cellar/cocoapods/1.16.2_2/libexec/gems/ (2154 files)
+    /opt/homebrew/Cellar/cocoapods/1.16.2_2/libexec/specifications/ (34 files)
+    /opt/homebrew/Cellar/cocoapods/1.16.2_2/sbom.spdx.json
+            Info Installing `cocoapods` with brew...
+    ==> Downloading https://ghcr.io/v2/homebrew/core/cocoapods/manifests/sha256:e80fcb8277780a3f820a3649d99bb2ad6bc6ecedef10ca44e41173a1c3985944
+    ######################################################################################################################################################### 100.0%
+    ==> Would reinstall 1 formula:
+    cocoapods 1.17.0_1 (8.4MB)
+    ==> Would install 1 dependency for cocoapods:
+    openssl@4 4.1.1
+    ==> Would upgrade 3 dependencies for cocoapods:
+    libyaml          0.2.5      -> 0.2.7
+    ca-certificates  2025-12-02 -> 2026-12-03
+    ruby             4.0.1      -> 4.0.10
+    ==> Do you want to proceed with the reinstallation? [y/n]
+    ==> Fetching downloads for: cocoapods
+    ✔︎ Bottle Manifest ca-certificates (2026-12-03)                                                                                      Verified     20.4KB/ 20.4KB
+    ✔︎ Bottle Manifest openssl@4 (4.1.1)                                                                                                 Verified     16.7KB/ 16.7KB
+    ✔︎ Bottle Manifest libyaml (0.2.7)                                                                                                   Verified     15.3KB/ 15.3KB
+    ✔︎ Bottle Manifest ruby (4.0.10)                                                                                                     Verified     25.4KB/ 25.4KB
+    ✔︎ Bottle ca-certificates (2026-12-03)                                                                                               Downloaded  103.4KB/103.4KB
+    ✔︎ Bottle libyaml (0.2.7)                                                                                                            Downloaded  108.9KB/108.9KB
+    ✔︎ Bottle openssl@4 (4.1.1)                                                                                                          Downloaded   11.5MB/ 11.5MB
+    ✔︎ Bottle cocoapods (1.17.0_1)                                                                                                       Downloaded    8.4MB/  8.4MB
+    ✔︎ Bottle ruby (4.0.10)                                                                                                              Downloaded   17.1MB/ 17.1MB
+    ==> Reinstalling cocoapods 
+    ==> Installing dependencies for cocoapods: ca-certificates ↑, openssl@4 and ruby ↑
+    ==> Upgrading cocoapods dependency: ca-certificates (2025-12-02 -> 2026-12-03)
+    ==> Pouring ca-certificates--2026-12-03.all.bottle.tar.gz
+    🍺  /opt/homebrew/Cellar/ca-certificates/2026-12-03: 5 files, 186.2KB
+    ==> Installing cocoapods dependency: openssl@4 (4.1.1)
+    ==> Pouring openssl@4--4.1.1.arm64_golden_gate.bottle.tar.gz
+    Unlinking /opt/homebrew/Cellar/openssl@3/3.6.1... 6558 symlinks removed.
+    🍺  /opt/homebrew/Cellar/openssl@4/4.1.1: 6,873 files, 24.7MB
+    ==> Upgrading cocoapods dependency: ruby (4.0.1 -> 4.0.10)
+    ==> Pouring ruby--4.0.10.arm64_golden_gate.bottle.tar.gz
+    🍺  /opt/homebrew/Cellar/ruby/4.0.10: 19,671 files, 59.7MB
+    ==> Installing cocoapods
+    ==> Pouring cocoapods--1.17.0_1.arm64_golden_gate.bottle.tar.gz
+    🍺  /opt/homebrew/Cellar/cocoapods/1.17.0_1: 13,199 files, 23.6MB
+    /opt/homebrew/Cellar/libimobiledevice/1.4.0/bin/afcclient
+    /opt/homebrew/Cellar/libimobiledevice/1.4.0/bin/idevice_id
+    /opt/homebrew/Cellar/libimobiledevice/1.4.0/bin/idevicebackup
+    /opt/homebrew/Cellar/libimobiledevice/1.4.0/bin/idevicebackup2
+    /opt/homebrew/Cellar/libimobiledevice/1.4.0/bin/idevicebtlogger
+    /opt/homebrew/Cellar/libimobiledevice/1.4.0/bin/idevicecrashreport
+    /opt/homebrew/Cellar/libimobiledevice/1.4.0/bin/idevicedate
+    /opt/homebrew/Cellar/libimobiledevice/1.4.0/bin/idevicedebug
+    /opt/homebrew/Cellar/libimobiledevice/1.4.0/bin/idevicedebugserverproxy
+    /opt/homebrew/Cellar/libimobiledevice/1.4.0/bin/idevicedevmodectl
+    /opt/homebrew/Cellar/libimobiledevice/1.4.0/bin/idevicediagnostics
+    /opt/homebrew/Cellar/libimobiledevice/1.4.0/bin/ideviceenterrecovery
+    /opt/homebrew/Cellar/libimobiledevice/1.4.0/bin/ideviceimagemounter
+    /opt/homebrew/Cellar/libimobiledevice/1.4.0/bin/ideviceinfo
+    /opt/homebrew/Cellar/libimobiledevice/1.4.0/bin/idevicename
+    /opt/homebrew/Cellar/libimobiledevice/1.4.0/bin/idevicenotificationproxy
+    /opt/homebrew/Cellar/libimobiledevice/1.4.0/bin/idevicepair
+    /opt/homebrew/Cellar/libimobiledevice/1.4.0/bin/ideviceprovision
+    /opt/homebrew/Cellar/libimobiledevice/1.4.0/bin/idevicescreenshot
+    /opt/homebrew/Cellar/libimobiledevice/1.4.0/bin/idevicesetlocation
+    /opt/homebrew/Cellar/libimobiledevice/1.4.0/bin/idevicesyslog
+    /opt/homebrew/Cellar/libimobiledevice/1.4.0/include/libimobiledevice/ (28 files)
+    /opt/homebrew/Cellar/libimobiledevice/1.4.0/lib/libimobiledevice-1.0.6.dylib
+    /opt/homebrew/Cellar/libimobiledevice/1.4.0/lib/pkgconfig/libimobiledevice-1.0.pc
+    /opt/homebrew/Cellar/libimobiledevice/1.4.0/lib/ (2 other files)
+    /opt/homebrew/Cellar/libimobiledevice/1.4.0/sbom.spdx.json
+    /opt/homebrew/Cellar/libimobiledevice/1.4.0/share/man/ (21 files)
+            Info Installing `libimobiledevice` with brew...
+    ==> Downloading https://ghcr.io/v2/homebrew/core/libimobiledevice/manifests/sha256:25871f13343a4675d665e45125bbe356c9385f4f623f43392c7a7680155c99e6
+    ######################################################################################################################################################### 100.0%
+    ==> Would reinstall 1 formula:
+    libimobiledevice 1.4.0_3 (524.6KB)
+    ==> Would upgrade 4 dependencies for libimobiledevice:
+    libplist               2.7.0 -> 2.8.1
+    libimobiledevice-glue  1.3.2 -> 1.3.3
+    libtatsu               1.0.5 -> 1.2.0
+    libusbmuxd             2.1.1 -> 2.1.1_1
+    ==> Do you want to proceed with the reinstallation? [y/n]
+    ==> Fetching downloads for: libimobiledevice
+    ✔︎ Bottle Manifest libimobiledevice-glue (1.3.3)                                                                                     Verified     16.8KB/ 16.8KB
+    ✔︎ Bottle Manifest libtatsu (1.2.0)                                                                                                  Verified     16.4KB/ 16.4KB
+    ✔︎ Bottle Manifest libplist (2.8.1)                                                                                                  Verified     15.7KB/ 15.7KB
+    ✔︎ Bottle Manifest libusbmuxd (2.1.1_1)                                                                                              Verified     27.2KB/ 27.2KB
+    ✔︎ Bottle libtatsu (1.2.0)                                                                                                           Downloaded   57.6KB/ 57.6KB
+    ✔︎ Bottle libusbmuxd (2.1.1_1)                                                                                                       Downloaded   58.8KB/ 58.8KB
+    ✔︎ Bottle libplist (2.8.1)                                                                                                           Downloaded  182.0KB/182.0KB
+    ✔︎ Bottle libimobiledevice (1.4.0_3)                                                                                                 Downloaded  524.6KB/524.6KB
+    ✔︎ Bottle libimobiledevice-glue (1.3.3)                                                                                              Downloaded   76.7KB/ 76.7KB
+    ==> Reinstalling libimobiledevice 
+    ==> Installing dependencies for libimobiledevice: libplist ↑, libimobiledevice-glue ↑, libtatsu ↑ and libusbmuxd ↑
+    ==> Upgrading libimobiledevice dependency: libplist (2.7.0 -> 2.8.1)
+    ==> Pouring libplist--2.8.1.arm64_golden_gate.bottle.tar.gz
+    🍺  /opt/homebrew/Cellar/libplist/2.8.1: 33 files, 664KB
+    ==> Upgrading libimobiledevice dependency: libimobiledevice-glue (1.3.2 -> 1.3.3)
+    ==> Pouring libimobiledevice-glue--1.3.3.arm64_golden_gate.bottle.tar.gz
+    🍺  /opt/homebrew/Cellar/libimobiledevice-glue/1.3.3: 21 files, 237.2KB
+    ==> Upgrading libimobiledevice dependency: libtatsu (1.0.5 -> 1.2.0)
+    ==> Pouring libtatsu--1.2.0.arm64_golden_gate.bottle.tar.gz
+    🍺  /opt/homebrew/Cellar/libtatsu/1.2.0: 12 files, 207.2KB
+    ==> Upgrading libimobiledevice dependency: libusbmuxd (2.1.1 -> 2.1.1_1)
+    ==> Pouring libusbmuxd--2.1.1_1.arm64_golden_gate.bottle.tar.gz
+    🍺  /opt/homebrew/Cellar/libusbmuxd/2.1.1_1: 17 files, 249.1KB
+    ==> Installing libimobiledevice
+    ==> Pouring libimobiledevice--1.4.0_3.arm64_golden_gate.bottle.tar.gz
+    🍺  /opt/homebrew/Cellar/libimobiledevice/1.4.0_3: 82 files, 2.2MB
+    /opt/homebrew/Cellar/xcodegen/2.45.4/bin/xcodegen
+    /opt/homebrew/Cellar/xcodegen/2.45.4/sbom.spdx.json
+    /opt/homebrew/Cellar/xcodegen/2.45.4/share/xcodegen/ (31 files)
+            Info Installing `xcodegen` with brew...
+    ==> Downloading https://ghcr.io/v2/homebrew/core/xcodegen/manifests/sha256:ec01434c54220313dd294047b8bd1e4d3bea40b491c4baca3dd2351790beeb1d
+    ######################################################################################################################################################### 100.0%
+    ==> Fetching downloads for: xcodegen
+    ✔︎ Bottle xcodegen (2.49.1)                                                                                                          Downloaded    2.9MB/  2.9MB
+    ==> Reinstalling xcodegen 
+    ==> Pouring xcodegen--2.49.1.arm64_golden_gate.bottle.tar.gz
+    🍺  /opt/homebrew/Cellar/xcodegen/2.49.1: 38 files, 10MB
+            Info "/Users/taishow2024/Documents/Repository/Weekend_Programming/rust/tauri/tauri-app-mac/tauri-mac-ios-app/src-tauri" relative to "/Users/taishow2024/Documents/Repository/Weekend_Programming/rust/tauri/tauri-app-mac/tauri-mac-ios-app/src-tauri/gen/apple" is "../../"
+    Generating Xcode project...
+    ⚙️  Generating plists...
+    ⚙️  Generating project...
+    ⚙️  Writing project...
+    Created project at /Users/taishow2024/Documents/Repository/Weekend_Programming/rust/tauri/tauri-app-mac/tauri-mac-ios-app/src-tauri/gen/apple/tauri-mac-ios-app.xcodeproj
+    victory: Project generated successfully!
+        Make cool apps! 🌻 🐕 🎉
+    ```
+    </details>
   - セットアップについて
     - Windows 11
       1.  Start a New Tauri Project
