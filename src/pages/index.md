@@ -9,6 +9,8 @@ title: リスキリング トップページ
 ```
 [最新ダイジェスト（2026/12/16～2026/12/31）](/digest/2026/December/2ndH) / [一覧](/digest/list)
 
+年間まとめ: [2026年](/digest/2026/annual)
+
 ##  環境 <a id="Environment"></a>
 ```
 独学環境の情報
