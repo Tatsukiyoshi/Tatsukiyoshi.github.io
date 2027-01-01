@@ -5,6 +5,11 @@ nav: main
 ---
 
 - Update History
+  - [Golden Gate 27.3.1](https://www.apple.com/jp/os/macos/)
+    <span style="color: red;">*<<2026/12/31 updated from Golden Gate 27.3>>*</span>
+    - アップデート
+      ![Update](/images/macOS/20261231_macOS_Golden_Gate27.3.1Update.png)
+      ![Version](/images/macOS/20261231_macOS_Golden_Gate27.3.1.png)
   - [Golden Gate 27.3](https://www.apple.com/jp/os/macos/)
     <span style="color: red;">*<<2026/12/21 updated from Golden Gate 27.2.1>>*</span>
     - アップデート
